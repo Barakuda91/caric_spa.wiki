@@ -1,23 +1,26 @@
                                             getDefaultSettingParamsValues
 ### Синтаксис 
 
-**Service.getDefaultSettingParamsValues([settingParams][, defaultValues][, useSettingParams])**
-
 Возвращаем массив параметров **settingParams** по умолчанию.
+
+`**Service.getDefaultSettingParamsValues([settingParams][, defaultValues][, useSettingParams])**`
 
 ### Аргументы
 
-**settingParams** [array] - Обязательный параметр, массив settingParams
+> **settingParams** [array] - Обязательный параметр, массив settingParams
 
-**defaultValues** [array] - массив установок по умолчанию. Если есть элемент в данном массиве, то в результат будет возвращён он, в противном случае будет возвращено значение, указаное в **settingParams**
+> **defaultValues** [array] - массив установок по умолчанию. Если есть элемент в данном массиве, то в результат будет возвращён он, в противном случае будет возвращено значение, указаное в **settingParams**
 
-**useSettingParams** [boolean = true]  - если false то НЕ используем значения массива **settingParams**   
+> **useSettingParams** [boolean = true]  - если false то НЕ используем значения массива **settingParams**   
+
+***
 
                                             modal
-### Синтаксис
-**Service.modal($rootScope[, options])**
 
 Создает или удаляет модальное окно.
+
+### Синтаксис
+`**Service.modal($rootScope[, options])**`
 
 ### Аргументы
 ** $rootScope** - обязательный параметр
@@ -36,3 +39,5 @@
 > **delay** [number] - задержка в мс, по истечению которой будет закрыто модальное окно.
 
 > **status** [string] - "success" - будет отображена иконка зелёного цвета, символизирующая успех действия "error" - будет отображена иконка красного цвета, которая говорит о возникшей ошибки 
+
+***
