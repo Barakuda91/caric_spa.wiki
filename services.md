@@ -3,7 +3,7 @@
 
 Возвращаем массив параметров **settingParams** по умолчанию.
 
-`**Service.getDefaultSettingParamsValues([settingParams][, defaultValues][, useSettingParams])**`
+`Service.getDefaultSettingParamsValues([settingParams][, defaultValues][, useSettingParams])`
 
 ### Аргументы
 
@@ -20,7 +20,7 @@
 Создает или удаляет модальное окно.
 
 ### Синтаксис
-`**Service.modal($rootScope[, options])**`
+`Service.modal($rootScope[, options])`
 
 ### Аргументы
 ** $rootScope** - обязательный параметр
